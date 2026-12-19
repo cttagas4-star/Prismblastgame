@@ -1,0 +1,8 @@
+{
+  "appId": "com.prismblast.puzzle",
+  "appName": "Prism Blast",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#070a14"
+  }
+}
